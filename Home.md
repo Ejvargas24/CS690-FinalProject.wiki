@@ -28,10 +28,24 @@ Welcome to the CS690-FinalProject wiki!
 * As Riya prepares for bed, she reviews her to-do list and realizes she forgot to send an invoice for a completed project. “If I had reminders, this wouldn’t keep happening,” she sighs, resolving to find a better way to manage her freelance work.
 
 ## Business Requirement
-* Business Requirement written here
+* Create a software program that assists in the organization of freelance related tasks.
 
 ## Use Cases
-* Use cases listed here with a link
+* UC1: Organize incoming emails
+  + FR1: Create a tag to categorize emails
+  + NFR1: Shall be easily usable by command prompts
+
+* UC2: Track deadlines for projects
+  + FR2: Sort projects by date
+  + NFR2: Deadlines displayed will not be distracting
+
+* UC3: Track income from completed projects
+  + FR3: Have a running count of income received from projects
+
+* UC4: To-do list with reminders
+  + FR4: Add, Edit, Delete tasks
+  + FR5: Reminder feature for tasks
+  + NFR1: Shall be easily usable by command prompts
 
 ## Constraints
 * .NET Version 8 must be used
