@@ -1,4 +1,4 @@
-Welcome to the CS690-FinalProject wiki!
+Welcome to the CS690 Project Management wiki!
 
 ## Scenario
 *  A day in the life of Riya 
