@@ -52,4 +52,4 @@ Welcome to the CS690 Project Management wiki!
 * The program must product a console project as the user interface
 
 ## Prototype
-* Link to page displaying the prototype
+* [Link to page displayed the prototype](https://github.com/Ejvargas24/CS690-FinalProject/wiki/Prototype)
