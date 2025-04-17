@@ -1,2 +1,2 @@
 # Architecture
-![image](https://github.com/user-attachments/assets/40591fc7-2cb9-44cb-ac2e-7fd013659dc9)
+![image](https://github.com/user-attachments/assets/6597abf3-b738-4e56-b143-e240e861811f)
