@@ -9,7 +9,8 @@ This document is for individuals to replicate the environment and make any desir
   * `git clone https://github.com/Ejvargas24/CS690-FinalProject`
 
 ## Testing
-Fill out once completed
+* Change to the solution folder by `cd ProjectManagement`
+* Run the test command `dotnet test` if the tests can pass, you're in the development environment
 
 # Confirm this on V2
 ## Running
