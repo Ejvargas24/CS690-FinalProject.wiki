@@ -1,7 +1,7 @@
 ## Download the executable
 * The latest release can be found here:
   * [Release](https://github.com/Ejvargas24/CS690-FinalProject/releases)
-* Download `ProjectManagementProject.zip`
+* Download `ProjectManagement.zip`
 * Navigate to the folder it downloaded in and unzip it to your desired location
 
 ## Running the application
