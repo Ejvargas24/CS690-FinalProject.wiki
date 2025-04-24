@@ -31,5 +31,5 @@ This repository is protected so you will not be able to commit to the main branc
 ## Make a release
 * Navigate to the solution directory
 * run `dotnet publish`
-* zip the project by `zip -r ProjectManagementProject *`
+* zip the project by `zip -r ProjectManagement *`
 * Create a new release in GitHub with the zip file, applicable version number, and notes
