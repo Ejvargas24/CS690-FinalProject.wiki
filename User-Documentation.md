@@ -86,8 +86,9 @@ For the purpose of this documentation, two tasks will be added and then one will
 * To remove a task, press 2 and enter.
 <img width="228" alt="image" src="https://github.com/user-attachments/assets/24094e8e-c419-4e8b-a1c7-f888bbab0b20" />
 
-* Enter the task that will be removed and press enter. (Will work on the format for V2)
-<img width="188" alt="image" src="https://github.com/user-attachments/assets/e295c809-bb02-4dc6-b434-2a609732f501" />
+* Enter the task that will be removed and press enter.
+<img width="228" alt="image" src="https://github.com/user-attachments/assets/b4eed7ff-6ce5-4f85-bcc5-4103a0b698b5" />
+
 
 * Press 3 and enter to view the task list.
 <img width="244" alt="image" src="https://github.com/user-attachments/assets/5d845c12-1666-49fd-8dcb-2b3ae62aee46" />
@@ -97,4 +98,5 @@ For the purpose of this documentation, two tasks will be added and then one will
 
 ## Exit
 * Press 4 and enter to exit the application.
-<img width="175" alt="image" src="https://github.com/user-attachments/assets/fd388183-0b87-4fc9-906c-4311ba9f1223" />
+<img width="286" alt="image" src="https://github.com/user-attachments/assets/1274b7cf-df5e-4afd-8bbe-2ce25b5b8048" />
+
